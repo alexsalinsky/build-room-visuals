@@ -942,5 +942,54 @@
   ],
   "starter_prompt": "Build me an offline meditation app I can install on my Android home screen from a web page, no app store. Let me pick the minutes by swiping a horizontal band, and remember my last choice. When I tap begin, wait a few seconds, ring one soft singing bowl bell, and ring three at the end, with an optional bell every 10 minutes. Synthesize the bell, don't use anyone's recording. It has to keep going with the screen locked, so render the whole session as one audio track instead of using timers. Add a list of my own guided audio files that I pick from my phone, stored on the device and playable offline. Keep the look calm: dark, soft colors, thin line icons, almost no text.",
   "diagram": "flowchart TD\n  A[\"<b>Me, swiping a time</b><br/><span class='eg'>band, remembers last</span>\"] --> B\n  B[\"<b>Render the sit</b><br/><span class='eg'>synthesized bowl, silence</span><br/>one audio track\"] --> C\n  C[\"<b>Play with screen locked</b><br/><span class='eg'>browser audio player</span>\"] --> D\n  D[\"<b>Closing bells</b><br/><span class='eg'>three strikes</span>\"]\n  G[\"<b>Me, adding files</b><br/><span class='eg'>phone file picker</span>\"] --> H\n  H[\"<b>Saved on the phone</b><br/><span class='eg'>IndexedDB</span><br/>works offline\"] --> P\n  P[\"<b>Guided tracks</b><br/><span class='eg'>recorded talks, chants</span>\"]\n  class A,G start\n  class D,P bucket"
+ },
+ {
+  "title": "Grand Slam Offer Builder",
+  "summary": "Runs any offer through Hormozi's $100M Offers step by step and hands back a proposal with decision points, an Offer Card and a draft sales page.",
+  "what_it_does": "Runs any offer (a course, cohort, service or launch) through Alex Hormozi's $100M Offers step by step and returns a proposal, not a decision. Each step shows what Hormozi recommends and why, the options for this offer, a pick, and a marked decision point. It starts by reading what already exists and asks only for what's missing, then ends with a one-page Offer Card and a draft sales page.",
+  "builder": "Alex",
+  "where": "Alex's builds, Nov 2026",
+  "why": "Alex wanted a repeatable, shareable way to build offers people feel stupid saying no to, without redoing the whole book from memory each time.",
+  "tools": [
+   "Claude skill",
+   "Claude Docs",
+   "HTML visual map"
+  ],
+  "category": "sales",
+  "demo_url": null,
+  "logged": "2026-11-30",
+  "integrations": [
+   "An AI assistant that runs skills, to walk the method step by step (Claude, ChatGPT)",
+   "A shared doc tool, to hold the proposal and decision points (Claude Docs, Google Docs)",
+   "What you already have on the offer: past prices, results, testimonials"
+  ],
+  "flow": [
+   {
+    "role": "Intake",
+    "eg": "reads what exists, asks what's missing"
+   },
+   {
+    "role": "Find the buyer and outcome",
+    "eg": "starving crowd, dream outcome"
+   },
+   {
+    "role": "Build the stack",
+    "eg": "problems to solutions, delivery, bonuses"
+   },
+   {
+    "role": "Lower the risk",
+    "eg": "guarantee, scarcity, urgency"
+   },
+   {
+    "role": "Price and name",
+    "eg": "value equation, MAGIC naming"
+   },
+   {
+    "role": "Proposal out",
+    "eg": "Offer Card, sales page draft"
+   }
+  ],
+  "starter_prompt": "Run my offer through Hormozi's $100M Offers and give me a proposal with decision points: here's what I sell, who buys it, past prices and results.",
+  "diagram": "flowchart TD\n  A[\"<b>Me, describing the offer</b><br/><span class='eg'>what I sell, who buys, past results</span>\"] --> B\n  B[\"<b>Intake</b><br/><span class='eg'>AI assistant</span><br/>asks only what is missing\"] --> C\n  C[\"<b>Buyer and outcome</b><br/><span class='eg'>starving crowd, dream outcome</span>\"] --> D\n  D[\"<b>Build the stack</b><br/><span class='eg'>problems to solutions, bonuses</span>\"] --> E\n  E[\"<b>Risk and price</b><br/><span class='eg'>guarantee, urgency, MAGIC name</span>\"] --> F\n  F[\"<b>Me, deciding</b><br/><span class='eg'>marked decision points</span>\"] -- changes --> D\n  F --> G[\"<b>Offer Card</b><br/><span class='eg'>shared doc</span>\"]\n  F --> H[\"<b>Sales page draft</b><br/><span class='eg'>HTML page</span>\"]\n  class A start\n  class G,H bucket"
  }
 ]
