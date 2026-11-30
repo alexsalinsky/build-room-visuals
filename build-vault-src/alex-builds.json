@@ -991,5 +991,99 @@
   ],
   "starter_prompt": "Run my offer through Hormozi's $100M Offers and give me a proposal with decision points: here's what I sell, who buys it, past prices and results.",
   "diagram": "flowchart TD\n  A[\"<b>Me, describing the offer</b><br/><span class='eg'>what I sell, who buys, past results</span>\"] --> B\n  B[\"<b>Intake</b><br/><span class='eg'>AI assistant</span><br/>asks only what is missing\"] --> C\n  C[\"<b>Buyer and outcome</b><br/><span class='eg'>starving crowd, dream outcome</span>\"] --> D\n  D[\"<b>Build the stack</b><br/><span class='eg'>problems to solutions, bonuses</span>\"] --> E\n  E[\"<b>Risk and price</b><br/><span class='eg'>guarantee, urgency, MAGIC name</span>\"] --> F\n  F[\"<b>Me, deciding</b><br/><span class='eg'>marked decision points</span>\"] -- changes --> D\n  F --> G[\"<b>Offer Card</b><br/><span class='eg'>shared doc</span>\"]\n  F --> H[\"<b>Sales page draft</b><br/><span class='eg'>HTML page</span>\"]\n  class A start\n  class G,H bucket"
+ },
+ {
+  "title": "AI fluency assessment that points people to the right next step",
+  "summary": "A 5-minute assessment for yourself or your team that works out your AI level, shows a short report and the product that fits.",
+  "what_it_does": "A 5-minute web assessment with two paths: one for yourself and one for your team. It works out an AI level from questions about what people actually do with AI, not what they say they know. At the end it shows a short report with how to improve, highlights the product that fits that level and lists the others in order of relevance. Answers save to a CRM sheet, and each result gets a link to share. All the wording lives in one settings file kept apart from the design, so questions and copy change without touching code.",
+  "builder": "Alex",
+  "where": "Alex's builds, Nov 2026",
+  "why": "Alex wanted a gift that teaches people where they stand with AI and how to grow, and that also brings in leads and sends each person to the offer that suits them.",
+  "tools": [
+   "Cloudflare Workers",
+   "Cloudflare D1",
+   "Google Sheets"
+  ],
+  "category": "sales",
+  "demo_url": null,
+  "logged": "2026-11-30",
+  "integrations": [
+   "A place to host a small web page with code behind it, to run the assessment (Cloudflare Workers, Vercel)",
+   "A small database, to keep each result for its share link (Cloudflare D1, Supabase)",
+   "A spreadsheet or CRM, to save every person's answers for follow-up (Google Sheets, Airtable)"
+  ],
+  "flow": [
+   {
+    "role": "Pick a path",
+    "eg": "for me, or for my team"
+   },
+   {
+    "role": "Behavior questions",
+    "eg": "what you do with AI today"
+   },
+   {
+    "role": "Score the level",
+    "eg": "rules in one settings file"
+   },
+   {
+    "role": "Report and best fit",
+    "eg": "how to improve, the product that fits"
+   },
+   {
+    "role": "Save and share",
+    "eg": "CRM sheet, share link"
+   }
+  ],
+  "starter_prompt": "Build me a 5-minute web assessment for my audience with two paths (for yourself or for your team). Ask about what people actually do, score them into levels, show a short report with how to improve and the offer that fits, save answers to my Google Sheet, and keep all the wording in one settings file separate from the design.",
+  "diagram": "flowchart TD\n  A[\"<b>Visitor</b><br/><span class='eg'>landing page, shared link</span>\"] --> B\n  B[\"<b>Pick a path</b><br/><span class='eg'>for me, for my team</span>\"] --> C\n  C[\"<b>Behavior questions</b><br/><span class='eg'>web page</span><br/>what you do today\"] --> D\n  D[\"<b>Contact details</b><br/><span class='eg'>name, email, role</span>\"] --> E\n  E[\"<b>Score the level</b><br/><span class='eg'>settings file</span>\"] --> F\n  E --> G\n  F[\"<b>Report and best fit</b><br/><span class='eg'>how to improve, product</span>\"] --> H[\"<b>Share link</b><br/><span class='eg'>small database</span>\"]\n  G[\"<b>CRM sheet</b><br/><span class='eg'>Google Sheets</span>\"]\n  class A start\n  class G,H bucket"
+ },
+ {
+  "title": "Membership sign-up that welcomes each buyer the right way",
+  "summary": "Checkout with seat counts that records each member, sends the welcome email that fits their level and adds the calls to their calendar.",
+  "what_it_does": "Handles everything after someone clicks buy. Checkout lets a buyer pick a plan and how many seats they want. When payment goes through, the system records the member, picks the welcome email that matches their assessment level, fills in the date of the next live call and adds the calls to their calendar. Team buyers get their own page to add the people they bought seats for, and each of those people gets their own welcome.",
+  "builder": "Alex",
+  "where": "Alex's builds, Nov 2026",
+  "why": "Alex wanted new members to get a welcome that fits where they are and a clear next step the minute they pay, and wanted leaders to buy for their team without a back-and-forth.",
+  "tools": [
+   "Cloudflare Workers",
+   "Stripe",
+   "Gmail API",
+   "Google Calendar API",
+   "Cloudflare D1"
+  ],
+  "category": "business-process",
+  "demo_url": null,
+  "logged": "2026-11-30",
+  "integrations": [
+   "A payment tool with checkout, to take payment and seat counts (Stripe, Lemon Squeezy)",
+   "A place to run code when a payment comes in, to record the member and send the welcome (Cloudflare Workers, Vercel)",
+   "A small database, to keep members and seats (Cloudflare D1, Supabase)",
+   "Your email account, to send the welcome emails (Gmail, Outlook)",
+   "Your calendar, to invite members to the live calls (Google Calendar, Outlook)"
+  ],
+  "flow": [
+   {
+    "role": "Checkout",
+    "eg": "plan and number of seats"
+   },
+   {
+    "role": "Record the member",
+    "eg": "payment confirmed, saved"
+   },
+   {
+    "role": "Pick the welcome",
+    "eg": "by assessment level, next call date"
+   },
+   {
+    "role": "Calendar invites",
+    "eg": "live calls added"
+   },
+   {
+    "role": "Team seats page",
+    "eg": "leader adds their people"
+   }
+  ],
+  "starter_prompt": "Build me a membership sign-up: a checkout where buyers pick a plan and number of seats, a step that records each member when payment goes through, sends a welcome email chosen by their level with the next live call date filled in, adds the calls to their calendar, and gives team buyers a page to add their people.",
+  "diagram": "flowchart TD\n  A[\"<b>Buyer</b><br/><span class='eg'>landing page</span>\"] --> B\n  B[\"<b>Checkout</b><br/><span class='eg'>Stripe</span><br/>plan and seats\"] --> C\n  C[\"<b>Record the member</b><br/><span class='eg'>small database</span>\"] --> D\n  D{\"<b>Level and seats</b>\"} -- starting out --> E\n  D -- already building --> E\n  D -- bought seats --> F\n  E[\"<b>Welcome email</b><br/><span class='eg'>Gmail</span><br/>next call date filled in\"] --> G\n  F[\"<b>Team seats page</b><br/><span class='eg'>leader adds people</span>\"] -- each person --> E\n  G[\"<b>Calendar invites</b><br/><span class='eg'>Google Calendar</span>\"]\n  class A start\n  class G bucket"
  }
 ]
