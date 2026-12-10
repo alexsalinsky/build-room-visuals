@@ -796,10 +796,10 @@
   "diagram": "flowchart TD\n  O[\"<b>Owner</b><br/><span class='eg'>chat, voice note</span><br/>how people find and buy\"] --> M\n  P[\"<b>Public pages</b><br/><span class='eg'>website, Instagram</span>\"] --> M\n  M[\"<b>AI funnel mapper</b><br/><span class='eg'>Claude, ChatGPT</span><br/>six stages, left to right\"] --> W[\"<b>Shared whiteboard</b><br/><span class='eg'>Claude Whiteboard, Miro</span>\"]\n  W --> R[\"<b>Me and the owner, reviewing live</b>\"]\n  R -- corrections --> M\n  R --> G[\"<b>Gaps and next steps</b><br/>question marks, a proposed version\"]\n  class O start\n  class G bucket"
  },
  {
-  "title": "Cut the feeds out of Reddit, Instagram, YouTube and Facebook",
+  "title": "Cut the feeds out of Reddit, Instagram, YouTube, Facebook and LinkedIn",
   "original_name": "Feed blocker",
   "summary": "A small Chrome extension that keeps messages and search but blocks the feeds, or makes you breathe and chase a button to get to them.",
-  "what_it_does": "One Chrome extension, a different level of friction per site. Reddit's home page and the popular feeds go to a grumpy cartoon bouncer who reminds you that you decided Reddit is bad for you, with a breathing circle and a nudge to drink water; subreddits and posts still open. Instagram's home feed, Explore and Reels open blank: you take three guided breaths, then catch a Show the feed button that runs from your mouse five times. Messages, notifications and profiles open normally. YouTube's home page and Subscriptions get the same gate, the left sidebar is gone, Shorts always get the bouncer, and videos play with no up-next column, no end-screen suggestions and autoplay off. Facebook's feed, stories, reels and Watch always land on Messages; Marketplace, groups and profiles still work.",
+  "what_it_does": "One Chrome extension, a different level of friction per site. Reddit's home page and the popular feeds go to a grumpy cartoon bouncer who reminds you that you decided Reddit is bad for you, with a breathing circle and a nudge to drink water; subreddits and posts still open. Instagram's home feed, Explore and Reels open blank: you take three guided breaths, then catch a Show the feed button that runs from your mouse five times. Messages, notifications and profiles open normally. YouTube's home page and Subscriptions get the same gate, the left sidebar is gone, Shorts always get the bouncer, and videos play with no up-next column, no end-screen suggestions and autoplay off. Facebook's feed, stories, reels and Watch always land on Messages; Marketplace, groups and profiles still work. LinkedIn's home feed is hidden in place with a short note, while the top bar keeps search, messages, jobs and notifications working.",
   "builder": "Alex",
   "where": "Alex's laptop, Nov 2026",
   "why": "The feeds are where the negativity and the lost hours come from, but the useful parts of these sites (messages, a specific subreddit, a search) live next door. Blocking whole sites throws those away, so this only cuts the parts built to hijack attention, and makes the rest a deliberate choice.",
@@ -816,7 +816,7 @@
   "flow": [
    {
     "role": "You open a page or click inside a site",
-    "eg": "reddit.com, Reels, Shorts, Facebook home"
+    "eg": "reddit.com, Reels, Shorts, Facebook home, LinkedIn feed"
    },
    {
     "role": "Page rules check the address",
