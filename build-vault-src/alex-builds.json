@@ -1085,5 +1085,53 @@
   ],
   "starter_prompt": "Build me a membership sign-up: a checkout where buyers pick a plan and number of seats, a step that records each member when payment goes through, sends a welcome email chosen by their level with the next live call date filled in, adds the calls to their calendar, and gives team buyers a page to add their people.",
   "diagram": "flowchart TD\n  A[\"<b>Buyer</b><br/><span class='eg'>landing page</span>\"] --> B\n  B[\"<b>Checkout</b><br/><span class='eg'>Stripe</span><br/>plan and seats\"] --> C\n  C[\"<b>Record the member</b><br/><span class='eg'>small database</span>\"] --> D\n  D{\"<b>Level and seats</b>\"} -- starting out --> E\n  D -- already building --> E\n  D -- bought seats --> F\n  E[\"<b>Welcome email</b><br/><span class='eg'>Gmail</span><br/>next call date filled in\"] --> G\n  F[\"<b>Team seats page</b><br/><span class='eg'>leader adds people</span>\"] -- each person --> E\n  G[\"<b>Calendar invites</b><br/><span class='eg'>Google Calendar</span>\"]\n  class A start\n  class G bucket"
+ },
+ {
+  "title": "Daily workbook app that reads prompts from a Google Sheet and writes your answers back",
+  "original_name": "Workbook",
+  "summary": "A phone app for working through a book's exercises one a day: it shows the next prompt from a Google Sheet, you type or speak an answer, and it saves it back to the sheet.",
+  "what_it_does": "A phone app for working through the exercises in a self-help book or a daily lesson book, one at a time. Each tab in a Google Sheet is a book, one row per prompt. Pick a book and the app opens on the first row not yet marked done. Type an answer or tap the mic and speak it, then tap mark done: the answer, the date and a Done check go back into that same row, and nothing else in the sheet changes. Past answers show newest first. It works with no signal: answers wait on the phone and send when it's back online, and a copy of past answers stays on the phone to read offline. Adding a new book means adding a tab with the same columns.",
+  "builder": "Alex",
+  "where": "Alex's phone, Dec 2026",
+  "why": "Alex wanted the reflection prompts from the books he's reading in one calm place, answered a little each day, with the answers kept in a sheet he owns rather than inside an app.",
+  "tools": [
+   "Claude Code",
+   "Cloudflare Workers",
+   "Google Sheets API",
+   "Progressive web app",
+   "Web Speech API"
+  ],
+  "category": "personal",
+  "demo_url": null,
+  "logged": "2026-12-14",
+  "integrations": [
+   "A Google Sheet with one tab per book and columns Number, Book, Chapter, Page, Prompt, My answer, Answered on, Done",
+   "Google OAuth with the Sheets scope, so the server can read the rows and write your answers",
+   "A small server host for the private API and the app files (Cloudflare Workers, Vercel, Netlify Functions)"
+  ],
+  "flow": [
+   {
+    "role": "Prompt list",
+    "eg": "Google Sheet, one tab per book"
+   },
+   {
+    "role": "Private API",
+    "eg": "Cloudflare Worker"
+   },
+   {
+    "role": "Answer",
+    "eg": "typing or phone speech to text"
+   },
+   {
+    "role": "Write back",
+    "eg": "same row: answer, date, done"
+   },
+   {
+    "role": "Offline copy",
+    "eg": "saved on the phone, syncs later"
+   }
+  ],
+  "starter_prompt": "Build me a phone web app I can install from a link for working through book exercises one a day. My prompts live in a Google Sheet: each tab is a book, columns Number, Book, Chapter, Page, Prompt, My answer, Answered on, Done. Show a card per book with how many are done, open each book on the first row with Done empty, let me type or dictate an answer with the phone's speech to text, and on mark done write only My answer, today's date and Done on that same row. Never add, move or delete rows. Show past answers newest first. Make it work offline: queue answers on the phone and send them when I'm back online, and keep a copy of past answers to read with no signal. Keep the sheet private behind a small server so the phone never holds a Google token. Calm dark look, thin line icons, little text.",
+  "diagram": "flowchart TD\n  A[\"<b>Prompt sheet</b><br/><span class='eg'>Google Sheets, Airtable</span><br/>one tab per book\"] --> B\n  B[\"<b>Private API</b><br/><span class='eg'>Cloudflare Worker</span>\"] --> C\n  C[\"<b>Next prompt</b><br/><span class='eg'>first row not done</span>\"] --> D\n  D[\"<b>Me, answering</b><br/><span class='eg'>typing, speech to text</span>\"] --> E\n  E[\"<b>Saved on the phone</b><br/><span class='eg'>local storage</span><br/>waits for signal\"] --> F\n  F[\"<b>Write back</b><br/><span class='eg'>answer, date, done</span>\"] --> A\n  E --> G[\"<b>Past answers</b><br/><span class='eg'>newest first</span><br/>readable offline\"]\n  class A start"
  }
 ]
