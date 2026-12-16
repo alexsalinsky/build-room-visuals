@@ -16,7 +16,7 @@ Each entry is a JSON object with these fields. Required unless marked optional.
 |---|---|---|---|
 | `id` | string (kebab-case slug) | yes | Globally unique. Convention: `<cohort>-s<N>-<builder-slug>-<short-tag>` for wins, `<cohort>-<short-tag>` for everything else, e.g. `rpa-s2-david-zoom-downloader`, `nc17-thesis-line`. |
 | `type` | enum | yes | One of: `clip`, `win`, `testimonial`, `lesson`, `screenshot`, `published`, `quote`. |
-| `cohort` | enum | yes | One of: `rpa`, `ginger-rpa`, `dbalp`, `ff-mon`, `ff-thu`, `nc17`, `hvr2`, `dcmex`, `none`, `cross-cohort`, or a **consulting engagement slug** (see below). |
+| `cohort` | enum | yes | One of: `rpa`, `ginger-rpa`, `dbalp`, `ff-mon`, `ff-thu`, `nc17`, `hvr2`, `dcmex`, `hvrai` (community co-working calls), `none`, `cross-cohort`, or a **consulting engagement slug** (see below). |
 | `title` | string (one line) | yes | Short and concrete. The card headline. |
 | `source_url` | string OR null | yes | Where this came from. Transcript file path (relative repo path is OK), Skool post URL, LinkedIn URL, Fathom URL. Null if unverified. |
 | `media_url` | string OR null | yes | YouTube unlisted, Drive, direct file. Null if no media uploaded yet. Use TODO marker in `notes` when waiting on upload. |

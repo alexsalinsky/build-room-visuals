@@ -1133,5 +1133,54 @@
   ],
   "starter_prompt": "Build me a phone web app I can install from a link for working through book exercises one a day. My prompts live in a Google Sheet: each tab is a book, columns Number, Book, Chapter, Page, Prompt, My answer, Answered on, Done. Show a card per book with how many are done, open each book on the first row with Done empty, let me type or dictate an answer with the phone's speech to text, and on mark done write only My answer, today's date and Done on that same row. Never add, move or delete rows. Show past answers newest first. Make it work offline: queue answers on the phone and send them when I'm back online, and keep a copy of past answers to read with no signal. Keep the sheet private behind a small server so the phone never holds a Google token. Calm dark look, thin line icons, little text.",
   "diagram": "flowchart TD\n  A[\"<b>Prompt sheet</b><br/><span class='eg'>Google Sheets, Airtable</span><br/>one tab per book\"] --> B\n  B[\"<b>Private API</b><br/><span class='eg'>Cloudflare Worker</span>\"] --> C\n  C[\"<b>Next prompt</b><br/><span class='eg'>first row not done</span>\"] --> D\n  D[\"<b>Me, answering</b><br/><span class='eg'>typing, speech to text</span>\"] --> E\n  E[\"<b>Saved on the phone</b><br/><span class='eg'>local storage</span><br/>waits for signal\"] --> F\n  F[\"<b>Write back</b><br/><span class='eg'>answer, date, done</span>\"] --> A\n  E --> G[\"<b>Past answers</b><br/><span class='eg'>newest first</span><br/>readable offline\"]\n  class A start"
+ },
+ {
+  "title": "Voice assistant that walks you through LinkedIn replies and drafts your answers",
+  "original_name": "LinkedIn reply walk-through",
+  "summary": "Talk to a voice assistant and it goes down your unanswered LinkedIn replies one at a time: it opens the person's profile, reads you their message, explains anything unclear, drafts your spoken answer and sends it when you tap.",
+  "what_it_does": "Say \"queue up the next one\" and the assistant opens the next person who replied to your outreach, shows their public profile, reads their message word for word and explains acronyms or context you might miss. You speak your answer loosely; it turns that into a short message in your voice, tightens it if you ask, flags anything it got wrong (like assuming where the person lives) and shows a draft with a send button. Nothing goes out until you tap send, then it lines up the next person. Built so replies get answered instead of piling up, at about 10 thoughtful replies an hour, and it can run while you do something else.",
+  "builder": "Alex",
+  "where": "Alex's outreach, Dec 2026",
+  "why": "Alex's LinkedIn openers got a 17 to 20% reply rate, then the replies stacked up because answering each one felt like a chore.",
+  "tools": [
+   "Claude Duet",
+   "Claude Code projects",
+   "Claude in Chrome",
+   "HeyReach",
+   "Skills"
+  ],
+  "category": "sales",
+  "demo_url": null,
+  "logged": "2026-12-16",
+  "integrations": [
+   "An outreach inbox that holds the replies (HeyReach, or LinkedIn messages directly)",
+   "A browser the assistant can drive to open profiles (Claude in Chrome or similar)",
+   "A voice assistant that can hand work to your project (Claude Duet, ChatGPT voice)",
+   "A skill that says how to brief you, quote messages word for word, draft in your voice and wait for your send"
+  ],
+  "flow": [
+   {
+    "role": "You, talking",
+    "eg": "\"queue up the next one\""
+   },
+   {
+    "role": "Reply inbox",
+    "eg": "HeyReach, LinkedIn messages"
+   },
+   {
+    "role": "Profile and message",
+    "eg": "opened in the browser, read aloud"
+   },
+   {
+    "role": "Your spoken answer",
+    "eg": "loose, in your words"
+   },
+   {
+    "role": "Draft with send button",
+    "eg": "tightened, checked, waits for you"
+   }
+  ],
+  "starter_prompt": "Help me build a voice-driven way to answer my LinkedIn replies. Ask me first where my replies live (LinkedIn inbox or an outreach tool), which voice assistant I use, and how I like to sound. Then write a skill that: opens the next unanswered reply, shows me the person's profile, reads me their message word for word, explains any acronym or context I might miss, takes my spoken answer, turns it into a short message in my voice, tells me anything it assumed, and shows a draft I approve before anything is sent. After I send, line up the next person. Start with three sample replies so we can test it.",
+  "diagram": "flowchart TD\n  A[\"<b>You, talking</b><br/><span class='eg'>voice assistant</span><br/>queue up the next one\"] --> B\n  B[\"<b>Reply inbox</b><br/><span class='eg'>HeyReach, LinkedIn</span>\"] --> C\n  C[\"<b>Profile and message</b><br/><span class='eg'>browser</span><br/>read word for word\"] --> D\n  D[\"<b>Your spoken answer</b><br/><span class='eg'>loose, your words</span>\"] --> E\n  E[\"<b>Draft</b><br/><span class='eg'>tightened, checked</span><br/>waits for your send\"] --> F\n  F[\"<b>Send, then next person</b>\"] --> B"
  }
 ]
