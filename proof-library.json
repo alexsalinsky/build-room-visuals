@@ -1,7 +1,7 @@
 {
   "$schema_doc": "proof-library-schema.md",
   "version": 1,
-  "last_updated": "2026-09-07",
+  "last_updated": "2026-12-16",
   "entries": [
     {
       "id": "linkedin-how-to-get-your-team-to-actually-use-ai",
@@ -7767,6 +7767,284 @@
       ],
       "notes": "AI-with-security explained on the spot to a CPA, in his terms, without alarmism. Note the client (Vlad) originated the pattern; Alex named why it's stronger. TODO: cut clip from https://fathom.video/share/7XuXis1_EEYsUmpWbZu8ShuCHJb1Yjh1 around 00:20:22 - 00:20:55.",
       "consent_note": "Alex's own words in a client call. His to reuse once client-identifying detail is stripped. The client's voice is not on this line."
+    },
+    {
+      "id": "hvrai-s1-ivaylo-five-roles",
+      "type": "win",
+      "cohort": "hvrai",
+      "title": "Ivaylo loaded his first five roles into his job-search model during co-working and has a step list to train it",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "01:57:01",
+      "quote": null,
+      "attribution": "Ivaylo (HvRAI co-working)",
+      "tags": [
+        "job-search",
+        "training",
+        "co-working"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom labels this turn as Alex; it is Ivaylo. Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s1-ari-job-search-assistant",
+      "type": "win",
+      "cohort": "hvrai",
+      "title": "Ari built a job-search assistant in Claude that searches four job sites, and left with a plan to score and rank roles",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:44:37",
+      "quote": null,
+      "attribution": "Ari (HvRAI co-working)",
+      "tags": [
+        "job-search",
+        "first-build"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s1-ludger-skills-start-over-prompt",
+      "type": "win",
+      "cohort": "hvrai",
+      "title": "Ludger started using skills so he stops rewriting prompts, and built an agent that writes a fresh start-over prompt to cut credit use on a 700-chats-a-day workload",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:33:29",
+      "quote": null,
+      "attribution": "Ludger (HvRAI co-working)",
+      "tags": [
+        "skills",
+        "credits",
+        "after-sales"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-ivaylo-having-you-there",
+      "type": "testimonial",
+      "cohort": "hvrai",
+      "title": "Ivaylo on co-working: happy to have the group there while he built",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "01:57:34",
+      "quote": "it was really, really nice, I'm very happy to have you guys just being there, you know, like I definitely had a couple of moments when I was like, oh, I should have checked this.",
+      "attribution": "Ivaylo (HvRAI co-working)",
+      "tags": [
+        "co-working",
+        "accountability"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s1-flipped-classroom-coworking",
+      "type": "lesson",
+      "cohort": "hvrai",
+      "title": "Co-working as a flipped classroom works: members bring their own work, teaching comes from their questions, then an hour of building with cameras on",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "01:58:06",
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "co-working",
+        "format"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "First Community Co-working & Coaching call. Two members moved real builds forward live. Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s1-news-first-then-demos",
+      "type": "lesson",
+      "cohort": "hvrai",
+      "title": "Run all the news first and fast, then demos; a demo inside news ate the slot and only 1 of 5 news items got covered",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:04:21",
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "format",
+        "timing"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Alex's own note after the call. Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s1-mini-hot-seat",
+      "type": "lesson",
+      "cohort": "hvrai",
+      "title": "An unplanned hot seat from a member's question gave the best lessons; name it a 5-minute mini hot seat and book the full one for next week",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:31:36",
+      "quote": null,
+      "attribution": null,
+      "tags": [
+        "format",
+        "hot-seat"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-alex-rocket-science",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "Match the model to the job: most of us aren't doing rocket science",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:36:00",
+      "quote": "Most of us don't need to be on Claude Fable for most things. It's just like that's for rocket science. We're mostly not doing rocket science.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "educates-on-ai",
+        "principle",
+        "credits"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-alex-show-it-great",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "Train AI with great examples; show a bad one only for a nuance",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "01:01:50",
+      "quote": "So really the only time you want to show what you don't like is when it's like a nuance to the great. So as much as possible, show it great. This is great. This is great. This is great. And that way it should just ignore terrible.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "educates-on-ai",
+        "training"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-alex-que-puedo-hacer-yo",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "The question isn't what AI can do, it's what I can do (one path at a time)",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:42:33",
+      "quote": "Pero yo no puedo revisar todos los caminos, todos los outputs, todos los resultados. Entonces la idea no es sobre qué puede hacer el IA, es qué puedo hacer yo.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "principle",
+        "spanish"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-alex-open-the-door",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "What to automate in outreach: the robot opens the door, you have the conversation",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:25:22",
+      "quote": "Like I'm okay asking the robot to open the door. Hey, here's a message to engage you so we can get a conversation started. I'm not right now okay with it doing the second step.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "principle",
+        "outreach",
+        "describes-the-work"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-robots-versus-robots",
+      "type": "clip",
+      "cohort": "hvrai",
+      "title": "Why your resume never reaches a person: applicant tracking systems, robots versus robots (34 s, cut)",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": "https://drive.google.com/file/d/1YnQq8qJ_75Q2pcnrqLc9fOyNFna51ytO/view",
+      "thumbnail": null,
+      "timestamp": "01:00:45",
+      "quote": "Unfortunately, that's the world we live in. Robots versus robots.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "educates-on-ai",
+        "job-search"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Cut 2026-12-16, 16x9 with HvR captions; GIF https://drive.google.com/file/d/1dyqP2knYN6o5UzlpYlubuf_tc2-yJslC/view. Passed cold-viewer story check. Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-duet-linkedin-demo",
+      "type": "clip",
+      "cohort": "hvrai",
+      "title": "Live demo: answering LinkedIn replies by voice with Claude Duet, which briefs, drafts, tightens and catches a mistake (2:02, cut)",
+      "source_url": "https://claude.ai/artifact/3KrgEyCjnTyxHFXTMrhzst",
+      "media_url": "https://drive.google.com/file/d/1f1NG287_-1NS2DkN95KLhqOIMp-NKE7Z/view",
+      "thumbnail": null,
+      "timestamp": "00:11:35",
+      "quote": null,
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "describes-the-work",
+        "demo",
+        "outreach"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-16",
+      "date_cleared": null,
+      "notes": "Cut 2026-12-16 from about 10 minutes of live demo. Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
     }
   ],
   "blocked_quotes": [
