@@ -1182,5 +1182,53 @@
   ],
   "starter_prompt": "Help me build a voice-driven way to answer my LinkedIn replies. Ask me first where my replies live (LinkedIn inbox or an outreach tool), which voice assistant I use, and how I like to sound. Then write a skill that: opens the next unanswered reply, shows me the person's profile, reads me their message word for word, explains any acronym or context I might miss, takes my spoken answer, turns it into a short message in my voice, tells me anything it assumed, and shows a draft I approve before anything is sent. After I send, line up the next person. Start with three sample replies so we can test it.",
   "diagram": "flowchart TD\n  A[\"<b>You, talking</b><br/><span class='eg'>voice assistant</span><br/>queue up the next one\"] --> B\n  B[\"<b>Reply inbox</b><br/><span class='eg'>HeyReach, LinkedIn</span>\"] --> C\n  C[\"<b>Profile and message</b><br/><span class='eg'>browser</span><br/>read word for word\"] --> D\n  D[\"<b>Your spoken answer</b><br/><span class='eg'>loose, your words</span>\"] --> E\n  E[\"<b>Draft</b><br/><span class='eg'>tightened, checked</span><br/>waits for your send\"] --> F\n  F[\"<b>Send, then next person</b>\"] --> B"
+ },
+ {
+  "title": "Flowchart that draws itself while you talk, and that you can edit live",
+  "original_name": "Live Flow",
+  "summary": "Press one key and talk through a process: boxes and arrows appear on screen within a second or two, and you can drag, rename and connect them yourself while it keeps building on your version.",
+  "what_it_does": "A web page with one big Draw button. Press D and it listens through the browser's free speech-to-text; every phrase goes to a fast AI model along with the chart as it is right now, and the model sends back small changes (add a box, draw an arrow, rename, delete) so the chart grows as you speak instead of redrawing. You can edit at any time: drag boxes, double-click to add or rename, drag a dot to draw an arrow, undo anything. The AI sees your hand edits, so if you move a box and say why, it fixes the arrows to match. You can also talk to it directly (\"make that a decision\", \"move that under apply\"). Press D again and it stops listening and stops spending. Share the tab on a call and repeat what others say.",
+  "builder": "Alex",
+  "where": "Humans V Robots: Amplified, Dec 2026",
+  "why": "On a call Alex stopped to sketch how AI helps a job search, and wanted the chart to appear as he talked instead of drawing it by hand.",
+  "tools": [
+   "Claude Code",
+   "Cloudflare Workers",
+   "Groq",
+   "Gemini",
+   "Chrome speech recognition"
+  ],
+  "category": "productivity",
+  "demo_url": null,
+  "logged": "2026-12-18",
+  "integrations": [
+   "A browser with built-in speech-to-text, to hear you for free (Chrome, Edge)",
+   "A fast AI model API key, to turn each phrase into chart changes (Groq, Gemini)",
+   "A small server or worker that holds the key and serves the page (Cloudflare Workers)"
+  ],
+  "flow": [
+   {
+    "role": "You, talking",
+    "eg": "press D, describe the process"
+   },
+   {
+    "role": "Speech-to-text",
+    "eg": "Chrome built-in"
+   },
+   {
+    "role": "Fast AI model",
+    "eg": "Groq, Gemini Flash Lite"
+   },
+   {
+    "role": "Live chart",
+    "eg": "small edits, never a redraw"
+   },
+   {
+    "role": "You, editing by hand",
+    "eg": "drag, rename, connect"
+   }
+  ],
+  "starter_prompt": "Help me build a web page that draws a flowchart while I talk. Ask me first which browser I use and which AI model keys I have. Then build: one Draw button and a hotkey that turn the microphone on and off (browser speech-to-text, so it costs nothing while off); each phrase I say goes to a fast model together with the current chart and my recent hand edits, and the model returns small edits only (add box, connect, rename, delete, move), never a full redraw, so boxes appear within a second or two. Make the chart fully editable by hand (drag, add, rename, draw arrows, delete, undo) and tell the model about my edits so it builds on my version. Keep the key on a small server, not in the page. Test it by describing how AI helps a job search.",
+  "diagram": "flowchart TD\n  A[\"<b>You, talking</b><br/><span class='eg'>press D to start</span>\"] --> B[\"<b>Speech-to-text</b><br/><span class='eg'>Chrome built-in</span><br/>free\"]\n  B --> C[\"<b>Fast AI model</b><br/><span class='eg'>Groq, Gemini Flash Lite</span><br/>small edits only\"]\n  C --> D[\"<b>Live chart</b><br/><span class='eg'>boxes and arrows</span>\"]\n  E[\"<b>You, editing by hand</b><br/><span class='eg'>drag, rename, connect</span>\"] --> D\n  D -- current chart and your edits --> C\n  class A,E start"
  }
 ]
