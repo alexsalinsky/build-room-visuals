@@ -1,7 +1,7 @@
 {
   "$schema_doc": "proof-library-schema.md",
   "version": 1,
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-23",
   "entries": [
     {
       "id": "linkedin-how-to-get-your-team-to-actually-use-ai",
@@ -8044,6 +8044,154 @@
       "date_captured": "2026-12-16",
       "date_cleared": null,
       "notes": "Cut 2026-12-16 from about 10 minutes of live demo. Fathom: https://fathom.video/share/kZQCaPq65o-BX5mx_hwmGNZPesamhJz-",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s2-alex-babysitting",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "Why to keep a build simple: babysitting a development process",
+      "source_url": "https://fathom.video/calls/945156285",
+      "media_url": "https://drive.google.com/file/d/1R6AyUEV2V4KAQDo-V4X0Ys-t_eDGD9y1/view",
+      "thumbnail": null,
+      "timestamp": "00:41:00",
+      "quote": "Otherwise you're babysitting a development process instead of a WhatsApp process.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "educates-on-ai",
+        "co-working"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-23",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/calls/945156285",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s2-alex-cyber-weather",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "Cyber attacks in 2027 will feel like the weather",
+      "source_url": "https://fathom.video/calls/945156285",
+      "media_url": "https://drive.google.com/file/d/1oprnqFyVNLSluFug5KFMXJ3rrFhPlqJa/view",
+      "thumbnail": null,
+      "timestamp": "00:04:55",
+      "quote": "We should expect cyber attacks in 2027 to feel like the weather... It's more about, can you weather the storm?",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "principle",
+        "security"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-23",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/calls/945156285",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s2-alex-convenience-security",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "Convenience versus security is the trade-off",
+      "source_url": "https://fathom.video/calls/945156285",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:18:01",
+      "quote": "It's all a trade-off of convenience versus security.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "principle",
+        "security"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-23",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/calls/945156285",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s2-alex-one-change-at-a-time",
+      "type": "copy",
+      "cohort": "hvrai",
+      "title": "Change one thing at a time so you know what broke",
+      "source_url": "https://fathom.video/calls/945156285",
+      "media_url": "https://drive.google.com/file/d/19hhlBsZ-231BhO2fuIX2k8dN7KG6BDCm/view",
+      "thumbnail": null,
+      "timestamp": "01:09:34",
+      "quote": "If you do all three things at once and something's broken, you won't know which part is broken.",
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "educates-on-ai",
+        "debugging"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-23",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/calls/945156285",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s2-alex-ai-bouncer",
+      "type": "clip",
+      "cohort": "hvrai",
+      "title": "Alex's AI bouncer demo: hides social feeds",
+      "source_url": "https://fathom.video/calls/945156285",
+      "media_url": "https://drive.google.com/file/d/1RdfoY1FNxZTmtb4BGWjBnkCfwSfl5Wo2/view",
+      "thumbnail": null,
+      "timestamp": null,
+      "quote": null,
+      "attribution": "Alex Salinsky (HvRAI co-working)",
+      "tags": [
+        "describes-the-work",
+        "demo"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-23",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/calls/945156285",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s2-andrew-retreat-branding",
+      "type": "win",
+      "cohort": "hvrai",
+      "title": "Andrew built retreat branding from his brain and set Metricool to post 2 a day for Sacred Performance and 1 a day for Quantum",
+      "source_url": "https://fathom.video/calls/945156285",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:23:18",
+      "quote": null,
+      "attribution": "Andrew (HvRAI co-working)",
+      "tags": [
+        "content",
+        "co-working"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-23",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/calls/945156285",
+      "consent_note": null
+    },
+    {
+      "id": "hvrai-s2-steve-aws-uk",
+      "type": "win",
+      "cohort": "hvrai",
+      "title": "Steve is moving his product to AWS with UK-only data storage for compliance",
+      "source_url": "https://fathom.video/calls/945156285",
+      "media_url": null,
+      "thumbnail": null,
+      "timestamp": "00:26:18",
+      "quote": null,
+      "attribution": "Steve (HvRAI co-working)",
+      "tags": [
+        "security",
+        "compliance",
+        "co-working"
+      ],
+      "status": "raw",
+      "date_captured": "2026-12-23",
+      "date_cleared": null,
+      "notes": "Fathom: https://fathom.video/calls/945156285",
       "consent_note": null
     }
   ],
