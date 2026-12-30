@@ -1182,5 +1182,47 @@
   ],
   "starter_prompt": "Help me build a voice-driven way to answer my LinkedIn replies. Ask me first where my replies live (LinkedIn inbox or an outreach tool), which voice assistant I use, and how I like to sound. Then write a skill that: opens the next unanswered reply, shows me the person's profile, reads me their message word for word, explains any acronym or context I might miss, takes my spoken answer, turns it into a short message in my voice, tells me anything it assumed, and shows a draft I approve before anything is sent. After I send, line up the next person. Start with three sample replies so we can test it.",
   "diagram": "flowchart TD\n  A[\"<b>You, talking</b><br/><span class='eg'>voice assistant</span><br/>queue up the next one\"] --> B\n  B[\"<b>Reply inbox</b><br/><span class='eg'>HeyReach, LinkedIn</span>\"] --> C\n  C[\"<b>Profile and message</b><br/><span class='eg'>browser</span><br/>read word for word\"] --> D\n  D[\"<b>Your spoken answer</b><br/><span class='eg'>loose, your words</span>\"] --> E\n  E[\"<b>Draft</b><br/><span class='eg'>tightened, checked</span><br/>waits for your send\"] --> F\n  F[\"<b>Send, then next person</b>\"] --> B"
+ },
+ {
+  "title": "Build Vault inside Claude",
+  "original_name": "Build Vault MCP",
+  "summary": "A connector members add to Claude that searches every Build Vault build and hands back how it works, the diagram and the starter prompt, right in the chat.",
+  "what_it_does": "Add one link to Claude as a custom connector and the whole Build Vault comes with it. Ask Claude something like \"is there a build for meeting notes?\" and it searches every build, then returns the one that fits: what it does, the tools, the flow diagram and the copy-paste starter prompt, so you can start building in the same chat. It can also list the categories or pull a random build when you want an idea. It reads the public vault page itself, so a new build shows up in Claude a few minutes after it lands in the vault, with nothing to update by hand.",
+  "builder": "Alex",
+  "where": "Humans V Robots members, Dec 2026",
+  "why": "So members get a build's starter prompt without leaving Claude to dig through the vault page.",
+  "tools": [
+   "Claude Code",
+   "Cloudflare Workers",
+   "MCP"
+  ],
+  "category": "productivity",
+  "demo_url": "https://hvr-build-vault.humansvrobots.workers.dev/",
+  "logged": "2026-12-30",
+  "integrations": [
+   "A public page or file that holds your library, for the connector to read (the Build Vault page)",
+   "A free serverless host to run the connector (Cloudflare Workers, Vercel)",
+   "An AI chat app that takes custom MCP connectors, where members paste the link (Claude, ChatGPT)"
+  ],
+  "flow": [
+   {
+    "role": "Member asking in chat",
+    "eg": "\"any build for meeting notes?\""
+   },
+   {
+    "role": "Custom connector",
+    "eg": "MCP server on Cloudflare Workers"
+   },
+   {
+    "role": "Library search",
+    "eg": "the public Build Vault page"
+   },
+   {
+    "role": "Build details back in chat",
+    "eg": "how it works, diagram, starter prompt"
+   }
+  ],
+  "starter_prompt": "Help me turn a library I already publish (a page or a JSON file of tools, recipes or templates) into an MCP connector people can add to Claude. Ask me first where the library lives and what one entry looks like. Then build a small, public, read-only MCP server on a free host like Cloudflare Workers with four tools: search entries by keyword, get one entry in full, list the categories, and pick a random entry. Have it read the live library with a short cache so new entries show up on their own, and store nothing. Add a simple landing page with the connector link and the steps to add it in Claude. Test it with three real questions before we deploy.",
+  "diagram": "flowchart TD\n  A[\"<b>Member, asking</b><br/><span class='eg'>Claude chat</span><br/>any build for this?\"] --> B\n  B[\"<b>Custom connector</b><br/><span class='eg'>MCP on Cloudflare Workers</span>\"] --> C\n  C[\"<b>Library page</b><br/><span class='eg'>public Build Vault</span><br/>cached 10 minutes\"] --> D\n  D{\"<b>Which tool</b>\"}\n  D --> E[\"<b>Search builds</b>\"]\n  D --> F[\"<b>Get one build</b>\"]\n  D --> G[\"<b>Categories or random</b>\"]\n  E --> H\n  F --> H\n  G --> H\n  H[\"<b>Answer in chat</b><br/><span class='eg'>flow, diagram, starter prompt</span>\"]\n  class A start\n  class H bucket"
  }
 ]
